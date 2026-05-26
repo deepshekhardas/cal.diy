@@ -128,7 +128,7 @@ export class SelectedCalendarsService {
       );
       await this.calendarsCacheService.deleteConnectedAndDestinationCalendarsCache(user.id);
       return removedCalendarEntry;
-    } catch (error) {
+      } catch (error) {
       if (error instanceof Error) {
         if (error.message === NO_SELECTED_CALENDAR_FOUND) {
           throw new NotFoundException(NO_SELECTED_CALENDAR_FOUND);
@@ -136,6 +136,7 @@ export class SelectedCalendarsService {
           throw new BadRequestException(MULTIPLE_SELECTED_CALENDARS_FOUND);
         }
       }
+      throw error;
     }
   }
 }
