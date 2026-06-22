@@ -385,7 +385,7 @@ export const EventSetupTab = (
                 loadingClassName="w-16"
                 htmlFor="locations"
                 className={customClassNames?.locationSection?.label}>
-                {t("location")}
+                {t("location_and_conferencing")}
                 {/*improve shouldLockIndicator function to also accept eventType and then conditionally render
                 based on Managed Event type or not.*/}
                 {shouldLockIndicator("locations")}

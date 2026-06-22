@@ -253,6 +253,11 @@ const Locations: React.FC<LocationsProps> = ({
                 )}
               </div>
 
+              {field.type === "conferencing" && (
+                <p className="text-subtle ml-6 mt-1 text-sm">
+                  {t("organizer_default_conferencing_app_hint")}
+                </p>
+              )}
               {isCalVideo && !isPlatform && <CalVideoSettings />}
 
               {eventLocationType?.supportsCustomLabel && eventLocationType?.type ? (
