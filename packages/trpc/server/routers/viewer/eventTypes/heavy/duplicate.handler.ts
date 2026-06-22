@@ -38,7 +38,18 @@ export const duplicateHandler = async ({ ctx, input }: DuplicateOptions) => {
             id: true,
           },
         },
-        hosts: true,
+        hosts: {
+          select: {
+            userId: true,
+            isFixed: true,
+            priority: true,
+            weight: true,
+            eventTypeId: true,
+            scheduleId: true,
+            groupId: true,
+            memberId: true,
+          },
+        },
         team: {
           select: {
             id: true,
